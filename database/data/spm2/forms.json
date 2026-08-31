@@ -1,0 +1,27 @@
+{
+  "instrument": {
+    "code": "SPM2",
+    "name": "Sensory Processing Measure, Second Edition",
+    "locale": "es"
+  },
+  "forms": [
+    {
+      "code": "child_home",
+      "name": "SPM-2 Hogar 5–12 años",
+      "context": "home",
+      "age_min_months": 60,
+      "age_max_months": 155,
+      "is_active": true,
+      "content_status": "pending_authorized_source"
+    },
+    {
+      "code": "child_school",
+      "name": "SPM-2 Escolar 5–12 años",
+      "context": "school",
+      "age_min_months": 60,
+      "age_max_months": 155,
+      "is_active": true,
+      "content_status": "transcribed_from_user_supplied_form"
+    }
+  ]
+}

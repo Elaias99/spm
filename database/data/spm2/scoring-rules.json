@@ -1,0 +1,76 @@
+{
+    "version": 1,
+    "status": "verified",
+    "forms": {
+        "child_school": {
+            "default_response_scores": {
+                "never": 1,
+                "occasionally": 2,
+                "frequently": 3,
+                "always": 4
+            },
+            "item_overrides": {
+                "71": {
+                    "never": 4,
+                    "occasionally": 3,
+                    "frequently": 2,
+                    "always": 1
+                },
+                "72": {
+                    "never": 4,
+                    "occasionally": 3,
+                    "frequently": 2,
+                    "always": 1
+                },
+                "73": {
+                    "never": 4,
+                    "occasionally": 3,
+                    "frequently": 2,
+                    "always": 1
+                },
+                "74": {
+                    "never": 4,
+                    "occasionally": 3,
+                    "frequently": 2,
+                    "always": 1
+                },
+                "75": {
+                    "never": 4,
+                    "occasionally": 3,
+                    "frequently": 2,
+                    "always": 1
+                },
+                "76": {
+                    "never": 4,
+                    "occasionally": 3,
+                    "frequently": 2,
+                    "always": 1
+                },
+                "77": {
+                    "never": 4,
+                    "occasionally": 3,
+                    "frequently": 2,
+                    "always": 1
+                },
+                "78": {
+                    "never": 4,
+                    "occasionally": 3,
+                    "frequently": 2,
+                    "always": 1
+                },
+                "79": {
+                    "never": 4,
+                    "occasionally": 3,
+                    "frequently": 2,
+                    "always": 1
+                },
+                "80": {
+                    "never": 4,
+                    "occasionally": 3,
+                    "frequently": 2,
+                    "always": 1
+                }
+            }
+        }
+    }
+}

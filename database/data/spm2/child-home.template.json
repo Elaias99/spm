@@ -1,0 +1,97 @@
+{
+  "assessment_form_code": "child_home",
+  "name": "SPM-2 Hogar 5–12 años",
+  "locale": "es",
+  "expected_total_items": 80,
+  "content_status": "structure_only_pending_authorized_source",
+  "sections": [
+    {
+      "code": "VIS",
+      "name": "Visión",
+      "position": 1,
+      "expected_item_range": [
+        1,
+        10
+      ],
+      "questions": [],
+      "content_status": "pending_authorized_source"
+    },
+    {
+      "code": "HEA",
+      "name": "Oído",
+      "position": 2,
+      "expected_item_range": [
+        11,
+        20
+      ],
+      "questions": [],
+      "content_status": "pending_authorized_source"
+    },
+    {
+      "code": "TOU",
+      "name": "Tacto",
+      "position": 3,
+      "expected_item_range": [
+        21,
+        30
+      ],
+      "questions": [],
+      "content_status": "pending_authorized_source"
+    },
+    {
+      "code": "T&S",
+      "name": "Gusto y olfato",
+      "position": 4,
+      "expected_item_range": [
+        31,
+        40
+      ],
+      "questions": [],
+      "content_status": "pending_authorized_source"
+    },
+    {
+      "code": "BOD",
+      "name": "Conciencia del cuerpo",
+      "position": 5,
+      "expected_item_range": [
+        41,
+        50
+      ],
+      "questions": [],
+      "content_status": "pending_authorized_source"
+    },
+    {
+      "code": "BAL",
+      "name": "Equilibrio y movimiento",
+      "position": 6,
+      "expected_item_range": [
+        51,
+        60
+      ],
+      "questions": [],
+      "content_status": "pending_authorized_source"
+    },
+    {
+      "code": "PLN",
+      "name": "Planificación e ideas",
+      "position": 7,
+      "expected_item_range": [
+        61,
+        70
+      ],
+      "questions": [],
+      "content_status": "pending_authorized_source"
+    },
+    {
+      "code": "SOC",
+      "name": "Participación social",
+      "position": 8,
+      "expected_item_range": [
+        71,
+        80
+      ],
+      "questions": [],
+      "content_status": "pending_authorized_source"
+    }
+  ]
+}

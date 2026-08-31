@@ -1,0 +1,31 @@
+{
+  "form_family": "SPM2_CHILD",
+  "locale": "es",
+  "options": [
+    {
+      "code": "never",
+      "abbreviation": "N",
+      "label": "Nunca",
+      "position": 1
+    },
+    {
+      "code": "occasionally",
+      "abbreviation": "O",
+      "label": "Ocasionalmente",
+      "position": 2
+    },
+    {
+      "code": "frequently",
+      "abbreviation": "F",
+      "label": "Frecuentemente",
+      "position": 3
+    },
+    {
+      "code": "always",
+      "abbreviation": "S",
+      "label": "Siempre",
+      "position": 4
+    }
+  ],
+  "note": "Este archivo define las opciones visibles. No asigna puntajes clínicos."
+}

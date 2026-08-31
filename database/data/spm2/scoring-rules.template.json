@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "status": "DO_NOT_USE_CLINICALLY_UNTIL_VERIFIED",
+  "response_codes": [
+    "never",
+    "occasionally",
+    "frequently",
+    "always"
+  ],
+  "forms": {
+    "child_school": {
+      "section_rules": {
+        "VIS": {
+          "rule": null,
+          "verified": false
+        },
+        "HEA": {
+          "rule": null,
+          "verified": false
+        },
+        "TOU": {
+          "rule": null,
+          "verified": false
+        },
+        "T&S": {
+          "rule": null,
+          "verified": false
+        },
+        "BOD": {
+          "rule": null,
+          "verified": false
+        },
+        "BAL": {
+          "rule": null,
+          "verified": false
+        },
+        "PLN": {
+          "rule": null,
+          "verified": false
+        },
+        "SOC": {
+          "rule": null,
+          "verified": false
+        }
+      }
+    },
+    "child_home": {
+      "section_rules": {
+        "VIS": {
+          "rule": null,
+          "verified": false
+        },
+        "HEA": {
+          "rule": null,
+          "verified": false
+        },
+        "TOU": {
+          "rule": null,
+          "verified": false
+        },
+        "T&S": {
+          "rule": null,
+          "verified": false
+        },
+        "BOD": {
+          "rule": null,
+          "verified": false
+        },
+        "BAL": {
+          "rule": null,
+          "verified": false
+        },
+        "PLN": {
+          "rule": null,
+          "verified": false
+        },
+        "SOC": {
+          "rule": null,
+          "verified": false
+        }
+      }
+    }
+  },
+  "note": "Completar únicamente con la clave de puntuación oficial/licenciada utilizada por la terapeuta."
+}

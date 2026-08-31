@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "status": "DO_NOT_USE_CLINICALLY_UNTIL_VERIFIED",
+  "forms": {
+    "child_school": {
+      "scales": {
+        "VIS": [],
+        "HEA": [],
+        "TOU": [],
+        "T&S": [],
+        "BOD": [],
+        "BAL": [],
+        "ST": [],
+        "PLN": [],
+        "SOC": []
+      }
+    },
+    "child_home": {
+      "scales": {
+        "VIS": [],
+        "HEA": [],
+        "TOU": [],
+        "T&S": [],
+        "BOD": [],
+        "BAL": [],
+        "ST": [],
+        "PLN": [],
+        "SOC": []
+      }
+    }
+  },
+  "expected_row_shape": {
+    "raw_score": "integer",
+    "t_score": "integer",
+    "percentile": "integer|string",
+    "classification": "string|null"
+  },
+  "note": "No se incluyeron tablas normativas. Deben cargarse desde una fuente oficial/licenciada y ser revisadas por la profesional."
+}

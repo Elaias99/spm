@@ -1,0 +1,19 @@
+{
+  "assessment_level": "child",
+  "composites": [
+    {
+      "code": "ST",
+      "name": "Total sensorial",
+      "source_sections": [
+        "VIS",
+        "HEA",
+        "TOU",
+        "T&S",
+        "BOD",
+        "BAL"
+      ],
+      "expected_item_count": 60,
+      "calculation": "pending_official_verification"
+    }
+  ]
+}

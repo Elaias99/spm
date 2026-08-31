@@ -1,0 +1,549 @@
+{
+  "assessment_form_code": "child_school",
+  "name": "SPM-2 Escolar 5–12 años",
+  "locale": "es",
+  "total_items": 80,
+  "source": {
+    "type": "user_supplied_material",
+    "note": "Texto transcrito de las fotografías aportadas por el usuario en esta conversación."
+  },
+  "content_status": "demo_ready_needs_clinical_review",
+  "sections": [
+    {
+      "code": "VIS",
+      "name": "Visión",
+      "position": 1,
+      "questions": [
+        {
+          "item_number": 1,
+          "position": 1,
+          "description": "Se distrae con objetos o gente que están visibles.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 2,
+          "position": 2,
+          "description": "Mira alrededor del salón o a sus compañeros mientras el/la maestro/a está hablando.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 3,
+          "position": 3,
+          "description": "Mira fijamente a la gente o a los objetos.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 4,
+          "position": 4,
+          "description": "Gusta mirar a objetos que giran o que se mueven.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 5,
+          "position": 5,
+          "description": "Pierde su lugar al leer o copiar textos.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 6,
+          "position": 6,
+          "description": "Tiene dificultad para seguir a objetos que se mueven con la vista.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 7,
+          "position": 7,
+          "description": "Tiene problemas para encontrar un objeto en medio de otros.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 8,
+          "position": 8,
+          "description": "Se tropieza con las cosas o con la gente como si no estuvieran ahí.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 9,
+          "position": 9,
+          "description": "Tiene dificultad para reconocer cómo se parecen o cómo difieren los objetos en base a sus colores, formas, o tamaños.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 10,
+          "position": 10,
+          "description": "Mira a objetos con el rabillo del ojo.",
+          "scoring_rule": null
+        }
+      ]
+    },
+    {
+      "code": "HEA",
+      "name": "Oído",
+      "position": 2,
+      "questions": [
+        {
+          "item_number": 11,
+          "position": 1,
+          "description": "Se angustia cuando hay sonidos fuertes o inesperados, como el de un afilador de lápices o un anuncio por el altoparlante.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 12,
+          "position": 2,
+          "description": "Se angustia cuando los demás aplauden o cantan.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 13,
+          "position": 3,
+          "description": "Tiene dificultad para seguir instrucciones verbales.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 14,
+          "position": 4,
+          "description": "Hace demasiado ruido durante períodos de transición.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 15,
+          "position": 5,
+          "description": "Tararea, canta, o hace ruidos extraños durante la clase.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 16,
+          "position": 6,
+          "description": "Confunde palabras que suenan más o menos igual como cuándo y cuánto.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 17,
+          "position": 7,
+          "description": "Se distrae o se fastidia con ruidos en el ambiente que otros ignoran como los de ventiladores o los de relojes haciendo tictac.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 18,
+          "position": 8,
+          "description": "No responde cuando llaman su nombre.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 19,
+          "position": 9,
+          "description": "Tiene problemas para prestar atención cuando hay ruidos en el salón de clase.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 20,
+          "position": 10,
+          "description": "Parece estar intensamente interesado/a en sonidos que otros no notan.",
+          "scoring_rule": null
+        }
+      ]
+    },
+    {
+      "code": "TOU",
+      "name": "Tacto",
+      "position": 3,
+      "questions": [
+        {
+          "item_number": 21,
+          "position": 1,
+          "description": "Se angustia con la sensación de ciertas texturas.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 22,
+          "position": 2,
+          "description": "Cuando otros lo/la tocan por accidente, los ataca o se aparta.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 23,
+          "position": 3,
+          "description": "No reacciona cuando lo/la tocan.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 24,
+          "position": 4,
+          "description": "Da codazos, da un golpecito, o toca a sus compañeros durante la clase o cuando están en fila.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 25,
+          "position": 5,
+          "description": "No se limpia la saliva o la comida de la cara.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 26,
+          "position": 6,
+          "description": "Rehúsa comidas con mezclas de texturas como el yogurt con fruta.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 27,
+          "position": 7,
+          "description": "Tiene dificultad para encontrar cosas en un bolsillo, una bolsa, o una mochila sin mirar.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 28,
+          "position": 8,
+          "description": "Disfruta de sensaciones que a otros les causarían dolor como el tirarse contra las paredes.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 29,
+          "position": 9,
+          "description": "Disfruta metiendo su cuerpo en espacios pequeños.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 30,
+          "position": 10,
+          "description": "Tiene dificultad para manipular objetos pequeños en su mano.",
+          "scoring_rule": null
+        }
+      ]
+    },
+    {
+      "code": "T&S",
+      "name": "Gusto y olfato",
+      "position": 4,
+      "questions": [
+        {
+          "item_number": 31,
+          "position": 1,
+          "description": "Se angustia con sabores de comidas que a otros niños no les molestan.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 32,
+          "position": 2,
+          "description": "No nota olores fuertes o raros como el olor de la pintura o de los plumones.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 33,
+          "position": 3,
+          "description": "Huele los objetos nuevos o las cosas nuevas antes de usarlos.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 34,
+          "position": 4,
+          "description": "Olfatea o huele a la gente.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 35,
+          "position": 5,
+          "description": "Se angustia debido a aromas del jabón, del perfume o de las lociones para la piel.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 36,
+          "position": 6,
+          "description": "Hace arcadas o vomita a causa de ciertos olores.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 37,
+          "position": 7,
+          "description": "Evita el baño debido a los olores.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 38,
+          "position": 8,
+          "description": "Rehúsa probar comidas o refrigerios nuevos.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 39,
+          "position": 9,
+          "description": "Insiste en comer solo ciertas comidas o ciertas marcas de alimentos.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 40,
+          "position": 10,
+          "description": "Evita las comidas que tengan un sabor o un olor fuerte.",
+          "scoring_rule": null
+        }
+      ]
+    },
+    {
+      "code": "BOD",
+      "name": "Conciencia del cuerpo",
+      "position": 5,
+      "questions": [
+        {
+          "item_number": 41,
+          "position": 1,
+          "description": "Muerde los juguetes, la ropa, u otros objetos repetidamente.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 42,
+          "position": 2,
+          "description": "Mueve los muebles de la clase de una manera brusca o con mucha fuerza.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 43,
+          "position": 3,
+          "description": "Pisa con fuerza o planta sus pies al caminar o al subir las escaleras.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 44,
+          "position": 4,
+          "description": "Salta de sitios en alto impactando sus pies con mucha fuerza.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 45,
+          "position": 5,
+          "description": "Usa demasiada fuerza para ciertas cosas, por ejemplo tira las puertas o presiona el teclado muy fuerte.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 46,
+          "position": 6,
+          "description": "Juega con sus compañeros/as de una manera demasiado brusca.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 47,
+          "position": 7,
+          "description": "Escribe y colorea con demasiada o muy poca fuerza.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 48,
+          "position": 8,
+          "description": "Derrama o vuelca las cosas.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 49,
+          "position": 9,
+          "description": "Rompe las cosas al presionarlas, jalarlas, o empujarlas demasiado fuerte.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 50,
+          "position": 10,
+          "description": "Pone demasiada comida en su boca.",
+          "scoring_rule": null
+        }
+      ]
+    },
+    {
+      "code": "BAL",
+      "name": "Equilibrio y movimiento",
+      "position": 6,
+      "questions": [
+        {
+          "item_number": 51,
+          "position": 1,
+          "description": "Engancha sus pies por la parte de abajo de la silla cuando está sentado/a.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 52,
+          "position": 2,
+          "description": "Se mece, se balancea, o se retuerce al estar sentado/a.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 53,
+          "position": 3,
+          "description": "Evita caminar sobre superficies desiguales que requieran equilibrio como la tierra o el pasto.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 54,
+          "position": 4,
+          "description": "Tiene que apoyarse en algo cuando se sienta en el suelo.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 55,
+          "position": 5,
+          "description": "Se desploma hacia adelante, o se echa hacia atrás, o se sujeta la cabeza con las manos cuando está sentado/a.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 56,
+          "position": 6,
+          "description": "Muestra poca coordinación en el uso de los dos lados de su cuerpo como en actividades que requieren las dos manos, por ejemplo, cortar con tijeras o agarrar una pelota.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 57,
+          "position": 7,
+          "description": "No se sujeta cuando se está cayendo.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 58,
+          "position": 8,
+          "description": "No mantiene bien el equilibrio.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 59,
+          "position": 9,
+          "description": "Se tropieza, se cae, o pierde el equilibrio al correr o hacer deportes.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 60,
+          "position": 10,
+          "description": "Busca oportunidades para estar de cabeza.",
+          "scoring_rule": null
+        }
+      ]
+    },
+    {
+      "code": "PLN",
+      "name": "Planificación e ideas",
+      "position": 7,
+      "questions": [
+        {
+          "item_number": 61,
+          "position": 1,
+          "description": "No hace las tareas diarias de forma consistente.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 62,
+          "position": 2,
+          "description": "No soluciona los problemas de una manera eficaz.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 63,
+          "position": 3,
+          "description": "No desempeña la secuencia lógica de acciones necesarias en su rutina diaria como al guardar sus artículos escolares.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 64,
+          "position": 4,
+          "description": "No termina las tareas que requieren varios pasos.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 65,
+          "position": 5,
+          "description": "Tiene dificultad imitando movimientos, sonidos, o expresiones correctamente.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 66,
+          "position": 6,
+          "description": "Tiene dificultad copiando un modelo completo correctamente para crear uno idéntico.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 67,
+          "position": 7,
+          "description": "Tiene problemas manteniendo un cuaderno o el espacio donde trabaja organizados.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 68,
+          "position": 8,
+          "description": "Necesita más práctica que los demás para adquirir una habilidad nueva.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 69,
+          "position": 9,
+          "description": "Toma más tiempo que los demás en completar las tareas necesarias.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 70,
+          "position": 10,
+          "description": "Tiene dificultad en generar ideas de qué hacer o qué construir como cuando está jugando con bloques o con materiales para el arte.",
+          "scoring_rule": null
+        }
+      ]
+    },
+    {
+      "code": "SOC",
+      "name": "Participación social",
+      "position": 8,
+      "questions": [
+        {
+          "item_number": 71,
+          "position": 1,
+          "description": "Trabaja bien en grupo.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 72,
+          "position": 2,
+          "description": "Demuestra atención hacia otros estudiantes.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 73,
+          "position": 3,
+          "description": "Maneja la frustración sin arrebatos o conducta agresiva.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 74,
+          "position": 4,
+          "description": "Se une a los juegos y actividades de sus compañeros de buena gana.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 75,
+          "position": 5,
+          "description": "Se une al juego con otros sin alterar lo que está transcurriendo.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 76,
+          "position": 6,
+          "description": "Conversa con otros sin pararse o sentarse demasiado cerca de ellos.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 77,
+          "position": 7,
+          "description": "Mantiene contacto visual apropiado al conversar.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 78,
+          "position": 8,
+          "description": "Pasa de una actividad a otra con facilidad.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 79,
+          "position": 9,
+          "description": "Comparte los materiales de la clase cuando se lo piden.",
+          "scoring_rule": null
+        },
+        {
+          "item_number": 80,
+          "position": 10,
+          "description": "Demuestra respeto y cortesía hacia los maestros y empleados.",
+          "scoring_rule": null
+        }
+      ]
+    }
+  ]
+}
